@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anuncy Senador</title>
+
+<style>
+:root{
+  --bg:#0d0d0d;
+  --card:#161616;
+  --roxo:#833AB4;
+  --rosa:#FD1D1D;
+  --laranja:#FCAF45;
+  --gradient:linear-gradient(135deg,var(--roxo),var(--rosa),var(--laranja));
+}
+
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:var(--bg);
+  color:white;
+}
+
+/* HERO */
+.hero{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:30px 20px;
+  background:radial-gradient(circle at top,var(--roxo),var(--bg));
+}
+
+.logo{
+  width:140px;
+  margin-bottom:15px;
+}
+
+.title{
+  font-size:30px;
+  font-weight:bold;
+  background:var(--gradient);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.subtitle{
+  margin-top:10px;
+  color:#ccc;
+  max-width:320px;
+  line-height:1.5;
+}
+
+/* BOTÃO */
+.btn{
+  margin-top:25px;
+  padding:14px 25px;
+  border-radius:30px;
+  background:var(--gradient);
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+  box-shadow:0 0 20px rgba(253,29,29,0.3);
+}
+
+.btn:hover{
+  transform:scale(1.05);
+}
+
+/* SECTION */
+.section{
+  padding:50px 20px;
+  text-align:center;
+}
+
+.card{
+  background:var(--card);
+  padding:25px;
+  border-radius:20px;
+  max-width:500px;
+  margin:15px auto;
+  box-shadow:0 0 25px rgba(0,0,0,0.5);
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:15px;
+}
+
+.item{
+  padding:20px;
+  border-radius:15px;
+  background:#1c1c1c;
+}
+
+.item strong{
+  display:block;
+  margin-bottom:5px;
+}
+
+/* FOOTER */
+.footer{
+  text-align:center;
+  padding:20px;
+  font-size:13px;
+  color:#777;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <img src="file_0000000058a871f58a5a69cc61397eef.png" class="logo">
+
+  <div class="title">Anuncy Senador</div>
+
+  <p class="subtitle">
+    A maior página de divulgação de Senador.  
+    Encontre tudo em um só lugar: produtos, serviços, eventos e notícias da cidade.
+  </p>
+
+  <a class="btn" href="https://wa.me/qr/NHXZS4JTCMZVK1">
+    Falar no WhatsApp
+  </a>
+</section>
+
+<!-- SOBRE -->
+<section class="section">
+  <div class="card">
+    <h2>O que é a Anuncy?</h2>
+    <p>
+      A Anuncy Senador é uma plataforma criada para divulgar tudo que acontece na cidade.
+      Aqui você encontra desde empresas locais até serviços independentes.
+    </p>
+    <p>
+      Nosso objetivo é conectar pessoas, negócios e oportunidades,
+      facilitando a descoberta de tudo que Senador tem a oferecer.
+    </p>
+  </div>
+</section>
+
+<!-- O QUE VOCÊ ENCONTRA -->
+<section class="section">
+  <h2>O que você encontra aqui?</h2>
+
+  <div class="grid">
+
+    <div class="item">
+      <strong>📢 Produtos</strong>
+      Comidas, roupas, açaí, lanches e muito mais.
+    </div>
+
+    <div class="item">
+      <strong>🛠️ Serviços</strong>
+      Profissionais locais oferecendo seus serviços.
+    </div>
+
+    <div class="item">
+      <strong>🎉 Eventos</strong>
+      Festas, shows e tudo que está acontecendo na cidade.
+    </div>
+
+    <div class="item">
+      <strong>📰 Notícias</strong>
+      Fique por dentro das novidades de Senador.
+    </div>
+
+  </div>
+</section>
+
+<!-- PARA QUEM QUER ANUNCIAR -->
+<section class="section">
+  <div class="card">
+    <h2>Quer anunciar?</h2>
+    <p>
+      Se você tem um negócio, produto ou serviço,
+      a Anuncy Senador pode te ajudar a alcançar mais pessoas.
+    </p>
+    <p>
+      Divulgamos seu conteúdo e conectamos você diretamente com clientes.
+    </p>
+
+    <a class="btn" href="https://wa.me/qr/NHXZS4JTCMZVK1">
+      Quero anunciar
+    </a>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="section">
+  <div class="card">
+    <h2>Contato</h2>
+    <p>
+      Fale diretamente com a gente pelo WhatsApp.
+    </p>
+
+    <a class="btn" href="https://wa.me/qr/NHXZS4JTCMZVK1">
+      Olá, me adicione no WhatsApp
+    </a>
+  </div>
+</section>
+
+<div class="footer">
+  © 2026 Anuncy Senador — Todos os direitos reservados
+</div>
+
+</body>
+</html>
